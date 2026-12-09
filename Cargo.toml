@@ -9,14 +9,13 @@ readme = "README.md"
 keywords=["polygon", "geohashes", "geospatial"]
 
 [dependencies]
-pyo3 = { version = "^0.29.0", features = ["extension-module", "abi3-py311"] }
-pyo3-arrow = "0.19"
-arrow-array = { version = "59", default-features = false }
-arrow-buffer = { version = "59", default-features = false }
-arrow-schema = { version = "59", default-features = false }
-geo = "^0.33"
+pyo3 = { version = "^0.30.0", features = ["extension-module", "abi3-py311"] }
+pyo3-arrow = "0.21"
+arrow-array = { version = "60", default-features = false }
+arrow-buffer = { version = "60", default-features = false }
+arrow-schema = { version = "60", default-features = false }
+geo = "^0.34"
 geohash = "^0.13.1"
-queue = "^0.3.1"
 geo-types = "^0.7.13"
 rayon = "^1"
 rustc-hash = "2"
@@ -33,9 +32,9 @@ extension-module = ["pyo3/extension-module"]
 default = ["extension-module"]
 
 [dev-dependencies]
-criterion = "0.5.1"
+criterion = "0.8"
 geohash = "^0.13.1"
-wkt = "0.12.0"
+wkt = "0.15"
 
 [[bench]]
 name = "bench"
